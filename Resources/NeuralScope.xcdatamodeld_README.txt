@@ -1,0 +1,24 @@
+// NeuralScope.xcdatamodeld contents would be created in Xcode
+// 
+// Entity: TelemetryEvent
+// Attributes:
+// - eventID: String
+// - timestamp: Date
+// - eventType: String
+// - metadata: Binary Data (allows external storage)
+//
+// For performance events:
+// - performanceMetricType: Integer 16
+// - performanceValue: Double
+// - performanceUnit: String
+//
+// For ML events:
+// - mlInferenceEventType: Integer 16
+// - mlModelIdentifier: String
+// - mlDuration: Double
+//
+// For system events:
+// - systemEventType: Integer 16
+
+// Note: This is a conceptual representation. The actual Core Data model
+// needs to be created using Xcode's data model editor.
