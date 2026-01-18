@@ -70,11 +70,17 @@ struct NeuralScopeConsoleView: View {
                         }
                         .tag(2)
                     
+                    MLExampleView()
+                        .tabItem {
+                            Label("ML Demo", systemImage: "brain")
+                        }
+                        .tag(3)
+                    
                     SettingsView(viewModel: viewModel)
                         .tabItem {
                             Label("Settings", systemImage: "gear")
                         }
-                        .tag(3)
+                        .tag(4)
                 }
             }
             .navigationBarHidden(true)

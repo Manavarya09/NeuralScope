@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<model type="com.apple.IDECoreDataModeler.DataModel" documentVersion="1.0" lastSavedToolsVersion="1" systemVersion="11A491" minimumToolsVersion="Automatic" sourceLanguage="Objective-C" userDefinedModelVersionIdentifier="">
+<model type="com.apple.IDECoreDataModeler.DataModel" documentVersion="1.0" lastSavedToolsVersion="22522" systemVersion="23G93" minimumToolsVersion="22522" sourceLanguage="Objective-C" userDefinedModelVersionIdentifier="">
     <entity name="TelemetryEvent" representedClassName="NSManagedObject" syncable="YES">
         <attribute name="eventID" optional="NO" attributeType="String" syncable="YES"/>
         <attribute name="timestamp" optional="NO" attributeType="Date" usesScalarValueType="NO" syncable="YES"/>
